@@ -4,9 +4,13 @@
   "description": "Projeto focado na criação de tabela (HTML) e estruturação dos arquivos CSS.",
   "keywords": [
     "html",
+    "html-semântico",
     "css",
     "bem",
-    "tabelas"
+    "tabelas",
+    "acessibilidade",
+    "filmes",
+    "catálogo"
   ],
   "homepage": "https://github.com/samuel-soarde/filmes-em-cartaz#readme",
   "bugs": {
