@@ -1,0 +1,93 @@
+------------------------------------------------------
+Projeto: Catálogo de Filmes
+------------------------------------------------------
+ - Criar o projeto com estruturação json (npm init)
+ - Criar um repositório público no GitHub
+ - Fazer comits utilizando os verbos corretos
+------------------------------------------------------
+Exemplos: 
+
+• feat: (nova funcionalidade)
+feat: adiciona coluna de ano de lançamento na tabela de filmes
+
+• fix: (correção de bug)
+fix: corrige alinhamento das células na listagem de títulos
+
+• refactor: (reestruturação do código sem mudar o comportamento visual ou funcional)
+refactor: substitui tags div por estrutura semântica de tabela HTML
+
+• style: (formatação visual, CSS ou identação, sem alterar a lógica)
+style: aplica cores alternadas nas linhas da tabela
+
+• chore: (tarefas de manutenção, organização ou arquivos auxiliares)
+chore: atualiza lista de filmes no arquivo de dados inicial 
+ 
+------------------------------------------------------
+Conteúdo:
+------------------------------------------------------
+ - Escolher os filmes (3 filmes + 1 lançamento)
+ - Escolher o cartaz (API - Placehold)
+ - Procurar a sinópse 
+ - Procurar o Trailer 
+ - Atores 
+ - Data de Lançamento 
+ - Período em Cartaz 
+ - Narração da sinópse (Transcrever texto com IA) 
+------------------------------------------------------
+Separação de arquivos por responsabilidades:
+------------------------------------------------------
+SRC --> Pasta 
+
+img--> Cartaz (imagens)
+audio --> Audio IA da transcrição (arquivo interno)
+css --> Estilização:
+ - Criar variáveis (design system) 
+ - Reset do sistema 
+ - Estruturar com a quantidade de arquivos necessários
+ - Criar classes utilizando metodologia BEM
+------------------------------------------------------
+Arquivo HTML 
+ - Semântico
+ - Atributos de acessibilidade (aria-label)
+ - Tabelas para organização de dados (atributos scope)
+ - Meta TAG description 
+
+------------------------------------------------------
+Criar um arquivo readme:
+------------------------------------------------------
+ - Criar uma descrição 
+ - Criar uma descrição sobre as tecnologias utilizadas
+ - Como baixar e executar o projeto local
+ - Procurar sites que criam o readme
+ - Linguagem Markdown (solicitar a IA que gere um código 
+Markdown)
+------------------------------------------------------
+Modelo Prompt para o Readme:
+------------------------------------------------------
+Visualizar Código Markdown --> https://markdownlivepreview.com/ 
+
+Atue como um desenvolvedor sênior especializado em portfólios tech. Crie um README.md em Markdown, direto e profissional, escrito em primeira pessoa, como se eu (estudante de Desenvolvimento de Sistemas) estivesse apresentando este projeto para um recrutador.
+Aguarde o envio dos meus arquivos para analisar a estrutura real antes de escrever. Escreva em Português-BR com uma linguagem simples e acessível. 
+Quando eu enviar os arquivos com o código, gere o README.md com as seguintes seções:
+
+1. Sobre o Projeto: Título, badges e uma introdução em primeira pessoa destacando minha jornada prática no desenvolvimento front-end (ex.: "Este projeto foi desenvolvido como parte da minha jornada prática de aprendizado...").
+
+2. O que o Projeto Faz: Resumo rápido das funcionalidades e da organização do conteúdo na página.
+
+3. Tecnologias e Tomada de Decisão: Lista das tecnologias usadas com uma copy curta e persuasiva explicando ao recrutador por que escolhi construir com base nativa (domínio dos fundamentos, código leve e zero dependência de frameworks).
+
+4. Boas Práticas (HTML Semântico e aria-label): Explicação objetiva de como apliquei tags semânticas (para SEO e organização) e o atributo aria-label (para acessibilidade e leitores de tela) no meu código.
+
+5. Como Executar Localmente: Passo a passo simples para clonar (git clone) e abrir o projeto no navegador (incluindo Live Server e instruções para instalação da extensão da extensão VCode).
+
+6. Contato: Espaço para meus links de LinkedIn e GitHub.
+
+Importante: Se o meu código não atender todas seções, me explique as alterações que preciso fazer, antes de gerar o código Markdown. 
+------------------------------------------------------
+
+
+
+
+
+
+
