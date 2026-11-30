@@ -23,6 +23,9 @@
 
 .films {
     padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .films-table {
@@ -31,10 +34,9 @@
     border: solid 1px var(--border-color);
     border-collapse: collapse;
     text-align: center;
-}
-
-.films-table caption {
-    color: black;
+    border-top: solid 10px royalblue;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
 }
 
 .films-table td, .films-table th {
