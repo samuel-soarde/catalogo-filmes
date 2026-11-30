@@ -39,6 +39,8 @@ Separação de arquivos por responsabilidades:
 SRC --> Pasta 
 
 img--> Cartaz (imagens)
+Link imagens: https://www.themoviedb.org/
+
 audio --> Audio IA da transcrição (arquivo interno)
 css --> Estilização:
  - Criar variáveis (design system) 

@@ -38,6 +38,10 @@
     border-top: solid 10px royalblue;
 }
 
+.films-table tr:nth-child(even) {
+    background-color: whitesmoke;
+}
+
 .films-table td, .films-table th {
     border: solid 1px var(--border-color);
 }
@@ -99,5 +103,5 @@
     font-size: var(--font-size-xl);
     color: darkgreen;
     font-weight: bold;
-    
+
 }
