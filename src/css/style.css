@@ -1,2 +1,86 @@
 @import url(/src/css/reset.css);
 @import url(/src/css/design-system.css);
+
+.header {
+    background-color: var(--header-bg-color);
+    height: 10vh;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header__title {
+    font-size: var(--font-size-xl);
+    color: var(--title-color)
+}
+
+.header__subtitle {
+    font-size: var(--font-size-md);
+    color: var(--title-color);
+}
+
+.films {
+    padding: 30px;
+}
+
+.films-table {
+    font-size: var(--font-size-md);
+    width: 100%;
+    border: solid 1px #0000002a;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.films-table caption {
+    color: black;
+}
+
+.films-table td, .films-table th {
+    border: solid 1px #0000002a;
+}
+
+.films-table__poster {
+    width: 200px;
+}
+
+.films-table__title {
+    font-size: var(--font-size-lg);
+    width: 170px;
+    padding: 20px;
+}
+
+.films-table__synopsis {
+    width: 350px;
+    font-size: var(--font-size-sm);
+    padding: 20px;
+}
+
+.films-table__trailer iframe {
+    width: calc(560px - 16px*4);
+    height: calc(315px - 9px*4);
+    padding: 10px;
+}
+
+.films-table__actors, .films-table__date, .films-table__theatrical-run {
+    font-size: var(--font-size-sm);
+    width: 120px;
+    padding: 10px;
+}
+
+.films-table__audio div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.films-table__audio audio {
+    width: 250px;
+}
+
+.films-table__audio p {
+    width: 100%;
+    font-size: var(--font-size-sm);
+    text-align: center;
+}
