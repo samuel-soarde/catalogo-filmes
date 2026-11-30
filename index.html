@@ -1,12 +1,67 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Filmes em Cartaz</title>
+    <title>Catálogo de Filmes</title>
     <link rel="stylesheet" href="/src/css/style.css">
 </head>
+
 <body>
-    
+
+    <header class="header">
+        <h1 class="header__title">Filmes em Cartaz</h1>
+        <p class="header__subtitle">Os melhores filmes para você assistir!</p>
+    </header>
+
+    <main>
+        <section class="films">
+            <table class="films-table">
+                <caption>Filmes em Cartaz</caption>
+                <thead>
+                    <th>Cartaz</th>
+                    <th>Filme</th>
+                    <th>Sinópse</th>
+                    <th>Trailer</th>
+                    <th>Atores</th>
+                    <th>Lançamento</th>
+                    <th>Tempo de exibição</th>
+                    <th>Transição Sinópse</th>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td class="films-table__poster"><img src="https://moviecom.com.br/site/wp-content/uploads/2026/09/16872_medio-1-260x385.jpg"
+                                alt=""></td>
+                        <td class="films-table__title">Entrando Numa Grande Fria</td>
+                        <td class="films-table__synopsis">Em novembro, o rei da comédia Ben Stiller e o vencedor do Oscar Robert De Niro estão de
+                            volta aos cinemas em “Entrando na Na Maior Fria”, quarto capítulo da franquia de sucesso
+                            Entrando Numa Fria. O filme tem como principal novidade a presença da vencedora do Grammy e
+                            indicada ao Oscar Ariana Grande. Escrito e dirigido por John Hamburg, que coescreveu os três
+                            filmes anteriores da franquia, Focker-In-Law é produzido pela indicada ao Oscar Jane
+                            Rosenthal e por Robert De Niro, além de Ben Stiller e do vencedor do Oscar John Lesher.</td>
+                        <td class="films-table__trailer"><iframe width="560" height="315"
+                                src="https://www.youtube.com/embed/5AJ3rJH-3gI?si=4gHmPLbVzU7hCMlK"
+                                title="YouTube video player" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                        <td class="films-table__actors">Robert De Niro, Owen Wilson, Ben Stiller, Ariana Grande, Skyler Gisondo</td>
+                        <td class="films-table__date">26 de novembro de 2026</td>
+                        <td class="films-table__theatrical-run">Até a 1º semana de Dezembro</td>
+                        <td class="films-table__audio">
+                            <div>
+                                <audio src="/src/audio/entrandonumagrandefria.mp3" controls></audio>
+                                <p>arquivo:/audio/engrandefria.mp3</p>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+    </main>
+
 </body>
+
 </html>
