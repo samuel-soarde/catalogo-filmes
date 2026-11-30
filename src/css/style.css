@@ -26,6 +26,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-bottom: 20px;
 }
 
 .films-table {
@@ -35,8 +36,6 @@
     border-collapse: collapse;
     text-align: center;
     border-top: solid 10px royalblue;
-    border-top-left-radius: 50px;
-    border-top-right-radius: 50px;
 }
 
 .films-table td, .films-table th {
@@ -90,4 +89,15 @@
     font-size: var(--font-size-sm);
     text-align: center;
     color: var(--audio-text-color);
+}
+
+.new {
+    border-top: solid 10px green;
+}
+
+.new caption {
+    font-size: var(--font-size-xl);
+    color: darkgreen;
+    font-weight: bold;
+    
 }
