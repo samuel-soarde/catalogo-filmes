@@ -28,7 +28,7 @@
 .films-table {
     font-size: var(--font-size-md);
     width: 100%;
-    border: solid 1px #0000002a;
+    border: solid 1px var(--border-color);
     border-collapse: collapse;
     text-align: center;
 }
@@ -38,7 +38,7 @@
 }
 
 .films-table td, .films-table th {
-    border: solid 1px #0000002a;
+    border: solid 1px var(--border-color);
 }
 
 .films-table__poster {
@@ -87,5 +87,5 @@
     width: 100%;
     font-size: var(--font-size-sm);
     text-align: center;
-    color: gray;
+    color: var(--audio-text-color);
 }
