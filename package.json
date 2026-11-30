@@ -1,0 +1,26 @@
+{
+  "name": "filmes-em-cartaz",
+  "version": "1.0.0",
+  "description": "Projeto focado na criação de tabela (HTML) e estruturação dos arquivos CSS.",
+  "keywords": [
+    "html",
+    "css",
+    "bem",
+    "tabelas"
+  ],
+  "homepage": "https://github.com/samuel-soarde/filmes-em-cartaz#readme",
+  "bugs": {
+    "url": "https://github.com/samuel-soarde/filmes-em-cartaz/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samuel-soarde/filmes-em-cartaz.git"
+  },
+  "license": "ISC",
+  "author": "Samuel",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
