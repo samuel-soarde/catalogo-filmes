@@ -56,3 +56,6 @@ Você pode visualizar este projeto na sua máquina seguindo os passos abaixo:
 Abra o terminal e execute o comando:
 ```bash
 git clone [https://github.com/samuel-soarde/filmes-em-cartaz.git](https://github.com/samuel-soarde/filmes-em-cartaz.git)
+
+```
+Clique duas vezes no arquivo index.html ou baixe a extensão Live Server no VSCode, clique botão direito no arquivo index.html e 'Open with Live Server'
