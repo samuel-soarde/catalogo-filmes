@@ -52,8 +52,8 @@
 }
 
 .films-table__synopsis {
-    width: 350px;
-    font-size: var(--font-size-md);
+    width: 300px;
+    font-size: var(--font-size-sm);
     padding: 20px;
 }
 
@@ -69,6 +69,10 @@
     padding: 10px;
 }
 
+.films-table__actors {
+    width: 140px;
+}
+
 .films-table__audio div {
     display: flex;
     flex-direction: column;
@@ -76,7 +80,7 @@
 }
 
 .films-table__audio audio {
-    width: 250px;
+    width: 230px;
 }
 
 .films-table__audio p {
