@@ -4,7 +4,6 @@
 .header {
     background-color: var(--header-bg-color);
     height: 10vh;
-    border-radius: 20px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -32,14 +31,20 @@
 .films-table {
     font-size: var(--font-size-md);
     width: 100%;
-    border: solid 1px var(--border-color);
     border-collapse: collapse;
     text-align: center;
-    border-top: solid 10px royalblue;
+    border-top: solid 10px var(--border-table);
+    box-shadow: 1px 1px 15px rgba(0,0,0,0.4);
+}
+
+.films-table caption {
+    font-size: var(--font-size-xl);
+    color: var(--color-caption);
+    font-weight: bold;
 }
 
 .films-table tr:nth-child(even) {
-    background-color: whitesmoke;
+    background-color: var(--bg-even-tr);
 }
 
 .films-table td, .films-table th {
@@ -95,13 +100,23 @@
     color: var(--audio-text-color);
 }
 
+/* .films-table tr:last-child td:first-of-type, tr{
+    border: solid 1px var(--border-color);
+    border-radius: 50px;
+}
+
+.films-table tr:last-child td:last-of-type, tr {
+    border: solid 1px var(--border-color);
+    border-radius: 50px;
+} */
+
 .new {
-    border-top: solid 10px green;
+    border-top: solid 10px var(--border-table-new);
 }
 
 .new caption {
     font-size: var(--font-size-xl);
-    color: darkgreen;
+    color: var(--color-caption-new);
     font-weight: bold;
 
 }

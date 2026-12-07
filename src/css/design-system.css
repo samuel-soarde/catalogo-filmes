@@ -5,9 +5,15 @@
     --font-size-xl: 3.2rem;
 
     --header-bg-color: rgb(87, 87, 87);
-    --title-color: white;
-    --text-color: black;
+    --title-color: #fff;
+    --text-color: #000;
     --audio-text-color: gray;
 
     --border-color: #0000002a;
-}
+
+    --border-table: #4169e1;
+    --color-caption: #000;
+    --bg-even-tr: #f5f5f5;
+    --border-table-new: #008000;
+    --color-caption-new: #006400;
+}   
