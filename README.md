@@ -39,12 +39,12 @@ Essa abordagem garante um código **leve, de carregamento instantâneo, zero dep
 
 ---
 
-## 4. Boas Práticas (HTML Semântico e `aria-label`)
+## 4. Boas Práticas (HTML Semântico e Acessibilidade)
 
 Durante o desenvolvimento, priorizei a qualidade do código pensando tanto em **SEO (otimização para mecanismos de busca)** quanto em **Acessibilidade Web (WCAG)**:
 
-* **HTML Semântico:** Utilizei tags estruturais como `<header>`, `<main>` e `<section>` para delimitar claramente cada área da página. Na organização dos dados, empreguei a estrutura completa de tabelas (`<table>`, `<caption>`, `<thead>`, `<tbody>`, `<th>`, `<td>`) utilizando o atributo **`scope="col"`** nos cabeçalhos para associar cada coluna aos seus respectivos dados. Além disso, configurei a tag `<meta name="description">` para indexação adequada e textos alternativos (`alt`) descritivos em todos os cartazes.
-* **Acessibilidade com `aria-label`:** Como a página contém múltiplos players de vídeo (`<iframe>`) e players de áudio (`<audio>`) repetidos linha a linha, um leitor de tela poderia anunciar elementos genéricos sem contexto. Para resolver isso, apliquei o atributo **`aria-label`** de forma descritiva em cada player (ex.: *"Ver o trailer de Eu Sou o Rocky"* e *"Ouvir sinopse de Entrando Numa Grande Fria"*), garantindo que pessoas com deficiência visual saibam exatamente qual mídia estão prestes a reproduzir.
+* **HTML Semântico:** Utilizei tags estruturais como `<header>`, `<main>` e `<section>` para delimitar claramente cada área da página. Na organização dos dados, empreguei a estrutura completa de tabelas (`<table>`, `<caption>`, `<thead>`, `<tbody>`, `<th>`, `<td>`) utilizando o atributo **`scope="col"`** nos cabeçalhos para associar cada coluna aos seus respectivos dados. Além disso, configurei a tag `<meta name="description">` e textos alternativos (`alt`) descritivos em todos os cartazes.
+* **Acessibilidade com `aria-label` e `aria-labelledby`:** Além de identificar o cabeçalho principal com `aria-label`, apliquei o atributo de forma descritiva em cada player de vídeo (`<iframe>`) e de áudio (`<audio>`) (ex.: *"Ver o trailer de Eu Sou o Rocky"* e *"Ouvir sinopse de Entrando Numa Grande Fria"*), garantindo que leitores de tela informem exatamente qual mídia será reproduzida. Também conectei cada `<section>` à legenda da sua respectiva tabela usando **`aria-labelledby`** (`id="em-cartaz"` e `id="lancamentos"`), criando uma navegação estruturada e acessível.
 
 ---
 
