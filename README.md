@@ -61,7 +61,7 @@ Abra o terminal (Prompt de Comando, PowerShell ou Git Bash), navegue até a sua 
 
 ```bash
 cd ~/Desktop
-git clone [https://github.com/samuel-soarde/catalogo-filmes.git](https://github.com/samuel-soarde/catalogo-filmes.git)
+git clone https://github.com/samuel-soarde/catalogo-filmes.git
 ```
 *(Dica: no Windows, você também pode abrir a Área de Trabalho, clicar com o botão direito em um espaço vazio, selecionar **"Abrir no Terminal"** e rodar apenas o comando `git clone`.)*
 
