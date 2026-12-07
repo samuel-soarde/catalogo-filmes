@@ -52,9 +52,38 @@ Durante o desenvolvimento, priorizei a qualidade do código pensando tanto em **
 
 Você pode visualizar este projeto na sua máquina seguindo os passos abaixo:
 
-### Passo 1: Clonar o repositório
-Abra o terminal e execute o comando:
+## 5. Como Executar Localmente
+
+Você pode visualizar este projeto na sua máquina seguindo os passos abaixo:
+
+### Passo 1: Acessar a Área de Trabalho e clonar o repositório
+Abra o terminal (Prompt de Comando, PowerShell ou Git Bash), navegue até a sua Área de Trabalho e clone o projeto:
+
 ```bash
-git clone https://github.com/samuel-soarde/catalogo-filmes.git
+cd ~/Desktop
+git clone [https://github.com/samuel-soarde/catalogo-filmes.git](https://github.com/samuel-soarde/catalogo-filmes.git)
 ```
-Clique duas vezes no arquivo index.html ou baixe a extensão Live Server no VSCode, clique botão direito no arquivo index.html e 'Open with Live Server'
+*(Dica: no Windows, você também pode abrir a Área de Trabalho, clicar com o botão direito em um espaço vazio, selecionar **"Abrir no Terminal"** e rodar apenas o comando `git clone`.)*
+
+### Passo 2: Abrir o projeto no VS Code
+Entre na pasta do projeto e abra-o no Visual Studio Code:
+```bash
+cd catalogo-filmes
+code .
+```
+
+### Passo 3: Executar com a extensão Live Server
+Para garantir o carregamento correto dos estilos, imagens e áudios, execute o projeto utilizando um servidor local no VS Code:
+1. Abra o VS Code e clique no ícone de **Extensões** na barra lateral esquerda (ou pressione `Ctrl + Shift + X`).
+2. Na barra de pesquisa, digite **Live Server** (desenvolvido por *Ritwick Dey*) e clique em **Instalar**.
+3. Com o arquivo `index.html` aberto, clique no botão **"Go Live"** no canto inferior direito da janela do VS Code (ou clique com o botão direito no código e selecione **"Open with Live Server"**).
+4. O projeto será aberto automaticamente no seu navegador padrão.
+
+---
+
+## 6. Contato
+
+Fique à vontade para entrar em contato comigo ou acompanhar meus outros projetos:
+
+* **GitHub:** [github.com/samuel-soarde](https://github.com/samuel-soarde)
+* **LinkedIn:** [linkedin.com/in/seu-perfil-aqui](https://www.linkedin.com/)
