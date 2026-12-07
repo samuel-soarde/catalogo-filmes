@@ -12,13 +12,13 @@
     "filmes",
     "catálogo"
   ],
-  "homepage": "https://github.com/samuel-soarde/filmes-em-cartaz#readme",
+  "homepage": "https://github.com/samuel-soarde/catalogo-filmes#readme",
   "bugs": {
-    "url": "https://github.com/samuel-soarde/filmes-em-cartaz/issues"
+    "url": "https://github.com/samuel-soarde/catalogo-filmes/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/samuel-soarde/filmes-em-cartaz.git"
+    "url": "git+https://github.com/samuel-soarde/catalogo-filmes.git"
   },
   "license": "ISC",
   "author": "Samuel",
