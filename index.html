@@ -12,14 +12,15 @@
 
 <body>
 
-    <header class="header">
-        <h1 class="header__title">Filmes em Cartaz</h1>
+    <header class="header" aria-label="Catálogo de filmes">
+        <h1 class="header__title" aria-label="Filmes em Cartaz">Catálogo de filmes</h1>
         <p class="header__subtitle">Os melhores filmes para você assistir!</p>
     </header>
 
     <main>
-        <section class="films">
+        <section class="films" aria-labelledby="em-cartaz">
             <table class="films-table">
+                <caption id="em-cartaz">Filmes em cartaz</caption>
                 <thead>
                     <tr>
                         <th scope="col">Cartaz</th>
@@ -158,10 +159,10 @@
             </table>
         </section>
 
-        <section class="films">
+        <section class="films" aria-labelledby="lancamentos">
             <table class="films-table new">
 
-                <caption>Fique ligado nos lançamentos!</caption>
+                <caption id="lancamentos">Fique ligado nos lançamentos!</caption>
 
                 <thead>
                     <tr>
@@ -178,7 +179,8 @@
 
                 <tbody>
                     <tr>
-                        <td class="films-table__poster"><img
+                        <td class="films-table__poster">
+                            <img
                                 src="/src/img/Doomsday.webp"
                                 alt="Doutor Destino aparece em destaque imponente, com armadura metálica escura, capa verde e máscara característica, frequentemente retratado impondo ameaça ou comandando Sentinelas.">
                         </td> <!-- Célula - poster -->
