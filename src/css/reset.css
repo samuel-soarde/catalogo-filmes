@@ -12,3 +12,11 @@ html {
 img {
     width: 100%;
 }
+
+body {
+    background-color: rgb(255, 248, 236);
+}
+
+table {
+    background-color: #fff;
+}
