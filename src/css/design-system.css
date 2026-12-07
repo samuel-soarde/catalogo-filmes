@@ -9,7 +9,8 @@
     --text-color: #000;
     --audio-text-color: gray;
 
-    --border-color: #0000002a;
+    --border-color: #0000000f;
+    --border-color-even: #0000002a;
 
     --border-table: #4169e1;
     --color-caption: #000;

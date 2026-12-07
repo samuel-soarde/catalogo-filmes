@@ -43,12 +43,13 @@
     font-weight: bold;
 }
 
-.films-table tr:nth-child(even) {
-    background-color: var(--bg-even-tr);
+.films-table td, .films-table th {  
+    border: solid 1px var(--border-color);
 }
 
-.films-table td, .films-table th {
-    border: solid 1px var(--border-color);
+.films-table tr:nth-child(even), .films-table tr:nth-child(even) td {
+    background-color: var(--bg-even-tr);
+    border: solid 1px var(--border-color-even);
 }
 
 .films-table__poster {
@@ -99,16 +100,6 @@
     text-align: center;
     color: var(--audio-text-color);
 }
-
-/* .films-table tr:last-child td:first-of-type, tr{
-    border: solid 1px var(--border-color);
-    border-radius: 50px;
-}
-
-.films-table tr:last-child td:last-of-type, tr {
-    border: solid 1px var(--border-color);
-    border-radius: 50px;
-} */
 
 .new {
     border-top: solid 10px var(--border-table-new);
